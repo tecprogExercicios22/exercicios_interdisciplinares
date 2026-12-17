@@ -1,4 +1,4 @@
-### Exercicio 36
+### Exercício 36
 
 __Fazer um programa para resolver sistemas lineares de equações com as seguintes características:__
 * __Ler um arquivo contendo os coeficientes das equações separados por espaço, uma equação por linha (coeficientes das incógnitas seguidos do termo independente).__
