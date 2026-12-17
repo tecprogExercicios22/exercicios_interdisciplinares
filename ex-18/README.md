@@ -1,4 +1,4 @@
-### Exercicio 18
+### Exercício 18
 
 __Implementar o layout de uma calculadora:__
 * __Caixa de texto com o número no alto da janela__
