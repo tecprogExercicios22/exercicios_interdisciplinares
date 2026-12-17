@@ -1,4 +1,4 @@
-### Exercicio 24
+### Exercício 24
 
 __Fazer um programa para:__
 * __Criar uma classe Departamento relacionada à classe Universidade (agregação, podendo iniciar sem departamentos e comportar até 50 departamentos).__
