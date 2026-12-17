@@ -1,4 +1,4 @@
-### Exercicio 33
+### Exercício 33
 
 __Escrever um programa que:__
 * __Receba uma string representando uma expressão aritmética na forma infixa. Os operadores, operandos e símbolos de precedência devem ser separados por espaços.__
