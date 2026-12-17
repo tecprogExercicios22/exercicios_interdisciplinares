@@ -1,4 +1,4 @@
-### Exercicio 38
+### Exercício 38
 
 __Fazer um programa para mostrar a variação da posição de um corpo em queda livre na atmosfera, considerando a resistência do ar, calculada de 2 formas:__
 * __Resultado analítico (integração da velocidade em função do tempo)__
