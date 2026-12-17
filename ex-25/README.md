@@ -1,4 +1,4 @@
-### Exercicio 25
+### Exercício 25
 
 __Fazer uma classe Aluno que possua as seguintes características:__
 * __Dois atributos do tipo inteiro: primeira nota parcial (de 0 a 100) e segunda nota parcial (de 0 a 100)__
