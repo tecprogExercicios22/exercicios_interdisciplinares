@@ -1,4 +1,4 @@
-### Exercicio 21
+### Exercício 21
 
 __Criar a classe Pessoa com as seguintes características:__
 * __Atributos: idade e dia, mês e ano de nascimento, nome da pessoa__
