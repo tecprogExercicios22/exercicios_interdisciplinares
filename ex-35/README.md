@@ -1,4 +1,4 @@
-### Exercicio 35
+### Exercício 35
 
 __Fazer um programa para efetuar operações comuns de vetor, com as seguintes características:__
 * __Item de menu "Adicionar vetor", no qual o usuário insere um nome para o vetor e dimensões `x` e `y` (vetores bidimensionais). Os vetores adicionados devem ser exibidos numa área de desenho.__
