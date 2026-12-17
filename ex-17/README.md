@@ -1,4 +1,4 @@
-### Exercicio 17
+### Exercício 17
 
 __Implementar o jogo da memória:__
 * __Jogo apresenta uma janela com 5 botões, contendo números ou figuras__
