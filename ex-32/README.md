@@ -1,4 +1,4 @@
-### Exercicio 32
+### Exercício 32
 
 __Fazer uma classe `ListNode` que represente os nós de uma lista encadeada, contendo o campo `nome` e uma referência `prox` para o próximo nó.__
 
