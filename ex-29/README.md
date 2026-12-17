@@ -1,4 +1,4 @@
-### Exercicio 29
+### Exercício 29
 
 __Escrever a classe `Pessoa` com atributos `nome` e `idade`, construtora e método `mostraDados()`.__
 
