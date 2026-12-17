@@ -1,4 +1,4 @@
-### Exercicio 16
+### Exercício 16
 
 __Implementar um conversor binário-decimal com as seguintes características:__
 * __Interface: duas caixas de texto para receber valores numéricos na base binária e na base decimal e botões para a conversão em ambos os sentidos__
