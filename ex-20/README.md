@@ -1,4 +1,4 @@
-### Exercicio 20
+### Exercício 20
 
 __Fazer uma aplicação com as seguintes características:__
 * __Barra de menu com o menu "Desenhar" e os itens de menu "Círculo" e "Quadrado".__
