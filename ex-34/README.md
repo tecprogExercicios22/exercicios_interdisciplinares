@@ -1,4 +1,4 @@
-### Exercicio 34
+### Exercício 34
 
 __Fazer um programa para:__
 * __Instanciar uma janela com uma área de desenho, uma combo box, cinco caixas de texto (`c0` a `c4`) e um botão "desenhar".__
