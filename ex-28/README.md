@@ -1,4 +1,4 @@
-### Exercicio 28
+### Exercício 28
 
 __Escrever a classe `Complexo`, com:__
 * __2 atributos float: `real` e `imag`__
