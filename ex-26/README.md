@@ -1,4 +1,4 @@
-### Exercicio 26
+### Exercício 26
 
 __Fazer um sistema de calculadora simples, composto das seguintes classes:__
 * __`CalcControle`: controle da calculadora ("processador"), com os métodos `executar()` e `_opera(opn1, opn2, op)`.__
