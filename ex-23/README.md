@@ -1,4 +1,4 @@
-### Exercicio 23
+### Exercício 23
 
 __Fazer um programa com as seguintes características:__
 * __Uma classe chamada Universidade que terá como atributo um nome e terá um método para informar o seu nome.__
