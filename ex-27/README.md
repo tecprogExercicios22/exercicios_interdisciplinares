@@ -1,4 +1,4 @@
-### Exercicio 27
+### Exercício 27
 
 __Implementar a classe `PolReg`, que define um polígono regular:__
 * __Atributos: número de lados e tamanho do lado__
