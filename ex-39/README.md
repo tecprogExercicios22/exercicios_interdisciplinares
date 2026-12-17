@@ -1,4 +1,4 @@
-### Exercicio 39
+### Exercício 39
 
 __Fazer um programa para simular a atração gravitacional entre dois corpos:__
 * __Instanciar uma janela com área de desenho representando uma porção bidimensional do espaço em escala planetária (ex: `100e6 km` por `100e6 km`).__
