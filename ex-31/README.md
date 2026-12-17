@@ -1,4 +1,4 @@
-### Exercicio 31
+### Exercício 31
 
 __Fazer uma classe `Empregado`, com atributos `nome`, `cpf` e `salario`. Escrever uma classe principal que:__
 * __Instancia um array de 5 empregados__
